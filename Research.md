@@ -1,0 +1,1 @@
+add all the research that was needed in the todo section of the project. please include all reference material! 
